@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GEOM GAME — Launcher oficial de escritorio</title>
+    <meta
+      name="description"
+      content="Sitio oficial de GEOM GAME (GEOM STUDIOS). Descarga el Launcher para Windows y gestiona tu biblioteca de juegos en un solo lugar."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anybody:ital,wdth,wght@0,100,400;0,150,800;1,150,900&family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+      <defs>
+        <linearGradient id="geomGrad" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#ff1f35" />
+          <stop offset="55%" stop-color="#ff1f35" />
+          <stop offset="100%" stop-color="#b3001b" />
+        </linearGradient>
+      </defs>
+    </svg>
+
+    <canvas id="bg-canvas" aria-hidden="true"></canvas>
+    <div class="aurora" aria-hidden="true"></div>
+
+    <!-- Navigation -->
+    <div class="progress" aria-hidden="true"></div>
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a href="#inicio" class="brand" aria-label="GEOM GAME Inicio">
+          <svg class="brand-hex" viewBox="0 0 64 64" aria-hidden="true">
+            <polygon points="32,4 56,18 56,46 32,60 8,46 8,18" fill="none" stroke="url(#geomGrad)" stroke-width="3" />
+            <polygon points="32,14 47,23 47,41 32,50 17,41 17,23" fill="url(#geomGrad)" opacity="0.18" />
+            <text x="32" y="39" text-anchor="middle" class="hex-letter">G</text>
+          </svg>
+          <span class="brand-meta">
+            <strong>GEOM GAME</strong>
+            <small>GEOM STUDIOS</small>
+          </span>
+        </a>
+
+        <nav class="nav" aria-label="Navegación principal">
+          <a href="#caracteristicas">Características</a>
+          <a href="#como-funciona">Cómo funciona</a>
+          <a href="#requisitos">Requisitos</a>
+          <a href="#descargar" class="nav-btn">Descargar</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="inicio">
+      <section class="hero">
+        <div class="scene" aria-hidden="true">
+          <div class="track"></div>
+        </div>
+
+        <div class="stage container">
+          <h1 class="hero-title">
+            <span class="word" data-par="0.18">GEOM GAME</span>
+          </h1>
+
+          <div class="art has-img" data-par="-0.06" aria-hidden="true">
+            <img id="hero-img" src="background.png" alt="GEOM GAME personaje principal" />
+          </div>
+
+          <p class="tagline">Todos tus juegos en un solo lugar.</p>
+
+          <div class="intro">
+            <p>
+              <strong>GEOM GAME Launcher</strong> es el cliente oficial de escritorio de
+              <strong>GEOM STUDIOS</strong>. Descarga, instala, actualiza y abre tus títulos desde
+              una biblioteca sincronizada con tu cuenta.
+            </p>
+            <div class="hero-cta" id="descargar">
+              <a
+                id="btn-download-main"
+                class="btn btn-primary"
+                href="downloads/GEOM-GAME-Launcher-Setup-1.0.0.exe"
+                download="GEOM-GAME-Launcher-Setup-1.0.0.exe"
+              >
+                <span>Descargar Launcher</span>
+              </a>
+              <a href="#como-funciona" class="btn btn-outline">Ver instalación</a>
+            </div>
+            <div class="download-meta">
+              <span id="installer-size">Instalador Windows x64</span>
+              <span>Versión 1.0.0</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="huds container">
+          <article class="hud">
+            <h2>Biblioteca central</h2>
+            <p>Todos los títulos de GEOM STUDIOS en un solo panel.</p>
+          </article>
+          <article class="hud">
+            <h2>Descargas verificadas</h2>
+            <p>Integridad SHA-256 comprobada antes de instalar.</p>
+          </article>
+          <article class="hud">
+            <h2>Cuenta unificada</h2>
+            <p>Una sesión para perfil, progreso y noticias.</p>
+          </article>
+          <div class="hud warn">
+            <b>WINDOWS</b>
+            <i></i>
+            <small>10 / 11 de 64 bits</small>
+          </div>
+        </div>
+      </section>
+
+      <!-- Features -->
+      <section id="caracteristicas" class="section container">
+        <div class="section-head">
+          <span class="kicker">PLATAFORMA</span>
+          <h2>Diseñado para tu biblioteca</h2>
+          <p>Todo lo que necesitas para descubrir, instalar y mantener tus lanzamientos de GEOM GAME al día.</p>
+        </div>
+        <div class="grid-4">
+          <article class="card">
+            <div class="icon-box">⊞</div>
+            <h3>Biblioteca central</h3>
+            <p>Accede a todos los títulos publicados por GEOM STUDIOS desde un solo panel limpio y rápido.</p>
+          </article>
+          <article class="card">
+            <div class="icon-box">↓</div>
+            <h3>Descargas verificadas</h3>
+            <p>Paquetes comprimidos con comprobación de integridad SHA-256 antes de cada instalación.</p>
+          </article>
+          <article class="card">
+            <div class="icon-box">◉</div>
+            <h3>Cuenta unificada</h3>
+            <p>Una sola sesión para tu perfil, biblioteca, progreso y noticias oficiales de la plataforma.</p>
+          </article>
+          <article class="card">
+            <div class="icon-box">⚡</div>
+            <h3>Ligero y directo</h3>
+            <p>Instalador compacto por usuario sin requerir privilegios de administrador ni procesos innecesarios.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Steps -->
+      <section id="como-funciona" class="section container">
+        <div class="section-head">
+          <span class="kicker">INSTALACIÓN</span>
+          <h2>Empieza en 3 pasos</h2>
+          <p>Instala el cliente una vez y gestiona todo desde la aplicación de escritorio.</p>
+        </div>
+        <div class="grid-3">
+          <article class="step">
+            <span class="step-idx">01</span>
+            <h3>Descarga el instalador</h3>
+            <p>Obtén <code>GEOM-GAME-Launcher-Setup-1.0.0.exe</code> para Windows 10 u 11 de 64 bits.</p>
+          </article>
+          <article class="step">
+            <span class="step-idx">02</span>
+            <h3>Instala e inicia sesión</h3>
+            <p>Ejecuta el asistente, abre GEOM GAME Launcher y entra con tu cuenta o crea una nueva.</p>
+          </article>
+          <article class="step">
+            <span class="step-idx">03</span>
+            <h3>Descarga y juega</h3>
+            <p>Explora el catálogo desde tu biblioteca, instala cualquier título disponible y mantelo actualizado.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Requirements -->
+      <section id="requisitos" class="section container">
+        <div class="req-panel">
+          <div>
+            <span class="kicker">SISTEMA</span>
+            <h2>Requisitos del Launcher</h2>
+            <p>Especificaciones mínimas para ejecutar el cliente de escritorio de GEOM GAME en Windows.</p>
+          </div>
+          <div class="req-list">
+            <div class="req-item"><span>Sistema operativo</span><strong>Windows 10 / 11 (64-bit)</strong></div>
+            <div class="req-item"><span>Procesador</span><strong>Dual Core 1.8 GHz o superior</strong></div>
+            <div class="req-item"><span>Memoria RAM</span><strong>2 GB mínimo (4 GB recomendado)</strong></div>
+            <div class="req-item"><span>Espacio en disco</span><strong>350 MB para el Launcher</strong></div>
+            <div class="req-item"><span>Red</span><strong>Conexión a internet para descargas y cuenta</strong></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Final CTA -->
+      <section class="cta-strip container">
+        <div>
+          <span class="kicker">GEOM GAME · v1.0.0</span>
+          <h2>Descarga el Launcher ahora</h2>
+          <p>Tu puerta de entrada oficial a todo el ecosistema de <strong>GEOM STUDIOS</strong>.</p>
+        </div>
+        <a
+          id="btn-download-secondary"
+          class="btn btn-primary"
+          href="downloads/GEOM-GAME-Launcher-Setup-1.0.0.exe"
+          download="GEOM-GAME-Launcher-Setup-1.0.0.exe"
+        >
+          <span>Descargar para Windows</span>
+        </a>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div class="footer-copy">
+          <strong>GEOM GAME · GEOM STUDIOS</strong>
+          <span>© 2026 Todos los derechos reservados.</span>
+        </div>
+        <div class="footer-links">
+          <button type="button" class="text-btn" data-legal="privacy">Privacidad</button>
+          <button type="button" class="text-btn" data-legal="terms">Términos y Licencia</button>
+        </div>
+      </div>
+    </footer>
+
+    <div id="modal" class="modal" hidden aria-hidden="true">
+      <div class="modal-bg" data-close="1"></div>
+      <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="modal-head">
+          <h3 id="modal-title">Aviso</h3>
+          <button type="button" class="modal-x" data-close="1" aria-label="Cerrar">×</button>
+        </div>
+        <div id="modal-body" class="modal-body" data-lenis-prevent></div>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+    <script src="efectos.js"></script>
+  </body>
+</html>
