@@ -1,5 +1,5 @@
 // Cambia esta URL si publicas el instalador en GitHub Releases, Cloudflare R2 u otro servidor.
-const LAUNCHER_DOWNLOAD_URL = 'downloads/GEOM-GAME-Launcher-Setup-1.0.0.exe';
+const LAUNCHER_DOWNLOAD_URL = 'downloads/GEOM-GAME-Launcher-Setup-1.0.0.zip';
 
 const LEGAL = {
   privacy: {
