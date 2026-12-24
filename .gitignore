@@ -5,3 +5,4 @@ node_modules/
 secrets.env
 *.log
 .DS_Store
+downloads/GEOM-GAME-Launcher-Setup-1.0.0.exe
