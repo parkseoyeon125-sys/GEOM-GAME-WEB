@@ -7,10 +7,10 @@
   --txt: #f6f4f2;
   --txt-dim: #b4adb0;
   --txt-mute: #8c8488;
-  --red: #ff1f35;
-  --red-dark: #c4001d;
-  --teal: #0f8f78;
-  --grad: linear-gradient(120deg, #ff1f35, #c4001d);
+  --red: #a30410;
+  --red-dark: #6e020b;
+  --teal: #6e020b;
+  --grad: linear-gradient(120deg, #a30410, #6e020b);
   --font-display: 'Anybody', system-ui, sans-serif;
   --font-body: 'Space Grotesk', 'Segoe UI', system-ui, sans-serif;
 }
@@ -51,8 +51,8 @@ body {
   z-index: -2;
   pointer-events: none;
   background:
-    radial-gradient(50vw 50vw at 95% 30%, rgba(15, 143, 120, 0.2), transparent 70%),
-    radial-gradient(45vw 45vw at 0 85%, rgba(255, 31, 53, 0.13), transparent 70%);
+    radial-gradient(50vw 50vw at 95% 30%, rgba(163, 4, 16, 0.2), transparent 70%),
+    radial-gradient(45vw 45vw at 0 85%, rgba(110, 2, 11, 0.22), transparent 70%);
 }
 
 .container {
@@ -102,7 +102,7 @@ body {
 .brand-hex {
   width: 40px;
   height: 40px;
-  filter: drop-shadow(0 0 12px rgba(255, 31, 53, 0.35));
+  filter: drop-shadow(0 0 12px rgba(163, 4, 16, 0.35));
 }
 
 .hex-letter {
@@ -172,7 +172,7 @@ body {
   font-size: 14px;
   color: #fff !important;
   background: var(--grad);
-  box-shadow: 0 10px 30px rgba(255, 31, 53, 0.32);
+  box-shadow: 0 10px 30px rgba(163, 4, 16, 0.32);
 }
 
 .btn {
@@ -188,7 +188,7 @@ body {
 .btn-primary {
   color: #fff;
   background: var(--grad);
-  box-shadow: 0 12px 34px rgba(255, 31, 53, 0.35);
+  box-shadow: 0 12px 34px rgba(163, 4, 16, 0.35);
 }
 
 .btn-outline {
@@ -214,7 +214,7 @@ body {
 .scene {
   position: absolute;
   inset: 0;
-  background: linear-gradient(158deg, #0f8f78 0%, #073d38 38%, #8d0b1c 70%, #d5132c 100%);
+  background: linear-gradient(158deg, #a30410 0%, #6e020b 38%, #8f0312 70%, #d40020 100%);
   clip-path: polygon(47% 0, 100% 0, 100% 100%, 30% 100%);
   -webkit-mask-image: linear-gradient(#000 72%, transparent 100%);
   mask-image: linear-gradient(#000 72%, transparent 100%);
@@ -237,12 +237,25 @@ body {
 
 .stage {
   position: relative;
-  height: clamp(680px, 92vh, 920px);
+  height: 100vh;
   display: grid;
   grid-template-columns: 1fr minmax(0, 420px) 1fr;
   align-items: end;
   padding-top: 76px;
   padding-bottom: 34px;
+}
+
+/* Degradado inferior estilo Netflix: el personaje se funde con el fondo */
+.stage::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 46%;
+  background: linear-gradient(180deg, transparent 0%, rgba(5, 5, 6, 0.45) 52%, var(--bg-0) 96%);
+  pointer-events: none;
+  z-index: 2;
 }
 
 /* Tipografía gigante detrás del personaje */
@@ -471,7 +484,7 @@ body {
   place-items: center;
   font-size: 20px;
   margin-bottom: 16px;
-  background: rgba(255, 31, 53, 0.14);
+  background: rgba(163, 4, 16, 0.14);
   color: var(--red);
 }
 
@@ -541,7 +554,7 @@ body {
   justify-content: space-between;
   gap: 24px;
   flex-wrap: wrap;
-  background: linear-gradient(110deg, rgba(255, 31, 53, 0.3), rgba(15, 143, 120, 0.14) 70%, transparent);
+  background: linear-gradient(110deg, rgba(163, 4, 16, 0.3), rgba(110, 2, 11, 0.2) 70%, transparent);
 }
 
 /* Footer */
@@ -670,13 +683,13 @@ body {
   background: var(--bg-0);
 }
 ::-webkit-scrollbar-thumb {
-  background: linear-gradient(#ff1f35, #0f8f78);
+  background: linear-gradient(#a30410, #6e020b);
   border-radius: 8px;
 }
 @supports not selector(::-webkit-scrollbar) {
   * {
     scrollbar-width: thin;
-    scrollbar-color: #a80f24 #050506;
+    scrollbar-color: #a30410 #050506;
   }
 }
 

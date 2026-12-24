@@ -109,7 +109,7 @@ if (canvas) {
 
       ctx.beginPath();
       ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-      ctx.fillStyle = 'rgba(255, 31, 53, 0.32)';
+      ctx.fillStyle = 'rgba(163, 4, 16, 0.32)';
       ctx.fill();
 
       for (let j = i + 1; j < pts.length; j++) {
@@ -121,7 +121,7 @@ if (canvas) {
           ctx.beginPath();
           ctx.moveTo(p.x, p.y);
           ctx.lineTo(q.x, q.y);
-          ctx.strokeStyle = `rgba(15, 143, 120, ${0.14 * (1 - d / 140)})`;
+          ctx.strokeStyle = `rgba(216, 35, 55, ${0.14 * (1 - d / 140)})`;
           ctx.lineWidth = 1;
           ctx.stroke();
         }
